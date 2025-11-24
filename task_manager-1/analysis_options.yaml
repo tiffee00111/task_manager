@@ -1,0 +1,13 @@
+# This file contains configuration options for the Dart analyzer.
+
+analyzer:
+  errors:
+    unused_import: ignore
+    dead_code: ignore
+  linter:
+    rules:
+      - prefer_single_quotes
+      - always_declare_return_types
+      - avoid_print
+      - public_member_api_docs
+      - lines_longer_than_80_chars: false

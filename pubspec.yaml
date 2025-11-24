@@ -1,0 +1,10 @@
+name: task_manager
+description: A simple Dart package for running tests.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0

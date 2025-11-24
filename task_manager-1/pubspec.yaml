@@ -1,0 +1,11 @@
+name: task_manager
+description: A simple task manager application.
+version: 0.1.0
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+dependencies:
+  # Add your project dependencies here
+dev_dependencies:
+  test: ^1.16.0
+flutter:
+  uses-material-design: true
